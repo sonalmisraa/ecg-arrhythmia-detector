@@ -1,0 +1,11 @@
+{
+  "signal_samples": 5000,
+  "template_samples": 200,
+  "sampling_rate_hz": 250.0,
+  "threshold": 0.5,
+  "demean_before_correlation": true,
+  "onset_sample": 2400,
+  "onset_time_seconds": 9.6,
+  "healthy_mean_correlation": 0.9933872893630462,
+  "healthy_min_correlation": 0.989883832450357
+}
