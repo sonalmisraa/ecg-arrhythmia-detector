@@ -1,5 +1,7 @@
 # ECG Arrhythmia Onset Detection
 
+[![Tests](https://github.com/sonalmisraa/ecg-arrhythmia-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/sonalmisraa/ecg-arrhythmia-detector/actions/workflows/tests.yml)
+
 A compact signal-processing pipeline that detects the first abnormal heartbeat in an ECG recording using a healthy-beat template. The detector uses **beat-wise normalized correlation** for onset localization and a **spectrogram** as an independent time-frequency check.
 
 > Educational prototype only. It is not a medical device and must not be used for clinical diagnosis.
@@ -56,7 +58,7 @@ ecg-arrhythmia-detector/
 ## Quick start
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/sonalmisraa/ecg-arrhythmia-detector.git
 cd ecg-arrhythmia-detector
 
 python3 -m venv .venv
@@ -64,7 +66,7 @@ source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
 python scripts/run_analysis.py
-pytest
+python -m pytest
 ```
 
 The analysis writes plots, a CSV of beat-level scores, and a JSON summary to `results/`.
